@@ -12,6 +12,10 @@ nom_cant_1|varchar|No|El nombre del cantón
 
 
 
+## nombre_tabla
+Nombre        | Tipo de Dato | Permite nulos | Descripción
+:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
+ | | | |
 
 
 
