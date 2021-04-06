@@ -1,4 +1,4 @@
-## nombre_tabla
+## canton
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
  |ogc_fid |int |Sí |Identificador de objeto geoespacial
