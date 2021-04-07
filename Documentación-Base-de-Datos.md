@@ -207,4 +207,6 @@ pueblo|varchar|No|El pueblo actual
 poblacion|numeric|No|Cantidad de habitantes
 repre_legal|varchar|No|Nombre oficial del territorio indígena
 wbk_geometry|geometry|No|Permite la localización de un lugar en el mapa
+---
 
+---
