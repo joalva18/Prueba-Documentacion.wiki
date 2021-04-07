@@ -48,6 +48,63 @@ Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
  |provincia |varchar |Sí |Nombre de la provincia
 canton|varchar|Sí|Nombre del cantón
+distrito|varchar|Sí|Nombre del distrito
+direccion|varchar|Sí|Dirección exacta de la vivienda. 
+nombre|varchar|Sí|Nombre del lugar
+lat|int|Sí|Latitud del lugar
+long|int|Sí|Longitud del lugar
+wkb_geometry|geometry|Sí|Coordenadas del lugar.
+
+
+## ordenes_fecha
+Se almacenarán los datos referentes a las órdenes realizadas en una fecha en específico, además se enlazará los datos a un distrito.
+
+Nombre        | Tipo de Dato | Permite nulos | Descripción
+:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
+ |fecha |date |No |Día en el cual se reportan los datos.
+cod_distrito|varchar|No|Distrito al que pertenece la orden
+denuncias_personas|int|Sí|Cantidad de personas denunciadas
+
+
+
+
+## prediccion_distrito
+Se almacenarán los datos referentes a las predicciones que se realizarán para cada distrito de nuestro país según los cálculos realizados a partir de los datos suministrados anteriormente en esta base de datos.
+Nombre        | Tipo de Dato | Permite nulos | Descripción
+:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
+ |codigo_distrito |int |No |Código del distrito
+nombre_distrito|varchar|Sí|Nombre del distrito
+mes|int|No|Número del mes al que pertenecen los datos
+semana|varchar|No|Semana a la que pertenecen los datos
+activos|int|Sí|Casos activos en el momento específico
+prevalencia|int|Sí|Tasa de prevalencia de los casos
+acumulado|int|Sí|Casos acumulados en el momento específico
+inv_acum|int|Sí| vacío
+grupo|varchar|Sí|Índice socio sanitario: muy bajo, bajo, medio, alto, muy alto.
+escenario|varchar|Sí|Comportamiento que siguen los casos de COVID-19: positivo, negativo, tendencial.
+
+
+
+## terr_indigena
+Nombre        | Tipo de Dato | Permite nulos | Descripción
+:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
+ |area_ofi|numeric |No |Área del territorio indígena
+pueblo|varchar|No|El pueblo actual
+poblacion|numeric|No|Cantidad de habitantes
+repre_legal|varchar|No|Nombre oficial del territorio indígena
+wbk_geometry|geometry|No|Permite la localización de un lugar en el mapa
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
