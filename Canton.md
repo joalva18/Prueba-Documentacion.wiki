@@ -23,6 +23,8 @@ Nombre        | Tipo de Dato | Permite nulos | Descripción
 casos_salon|int|Sí|Cantidad de personas hospitalizadas en salón.
 casos_uci|int|Sí|Cantidad de personas hospitalizadas en una Unidad de Cuidados Intensivos.
 indice_positividad|float|Sí|Porcentaje de personas que dan positivo en la prueba de COVID-19 entre todas las personas que se hicieron la prueba
+vacunas_primera_dosis|int|Sí|Cantidad de primeras dosis de vacunas contra el COVID-19 aplicada en la población.
+vacunas_segunda_dosis|int|Sí|Cantidad de seguundas dosis de vacunas contra el COVID-19 aplicada en la población.
 
 
 ## distrito
