@@ -60,7 +60,6 @@ wkb_geometry|geometry|Sí|Coordenadas del lugar.
 
 ## ordenes_fecha
 Se almacenarán los datos referentes a las órdenes realizadas en una fecha en específico, además se enlazará los datos a un distrito.
-
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
  |fecha |date |No |Día en el cual se reportan los datos.
