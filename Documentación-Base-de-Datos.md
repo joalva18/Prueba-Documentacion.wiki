@@ -69,6 +69,7 @@ cantidad|int|No|Cantidad de denuncias en el distrito|
 
 
 ## distrito
+Se almacenarán los datos referentes a cada distrito de nuestro país en específico. Dentro de esta tabla se ubican diferentes datos como lo son los de ubicación del distrito, códigos y nombres de provincia - cantón - distrito al que le pertenecen y un ID.
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
 |ogc_fid |int |No |Identificador de objeto geoespacial
@@ -172,6 +173,7 @@ shape_area|float|No|Área de la figura|
 
 
 ## terr_indigena
+Esta tabla contiene información sobre territorios indígenas, su cantidad de habitantes, el nombre del pueblo, su representación legal y área.
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
 |area_ofi|numeric |No |Área del territorio indígena
