@@ -1,7 +1,7 @@
 ## acumulado_distrito
 Se almacenarán los datos referentes a la acumulación de todos la información en general con respecto a cada distrito de nuestro país. En esta tabla se tiene control de datos como los casos diarios, cantidad total de casos acumulados, fallecidos, activos, casos del día, órdenes sanitarias y muchos otros más con cada día en específico.
 
-Nombre        | Tipo de Dato | Permite nulos | Descripción
+Nombre|Tipo de Dato|Permite nulos|Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
 fecha | date | No | Día en el cual se reportan los datos|
 codigo_distrito|int|No|Código del distrito|
@@ -25,8 +25,8 @@ poblacion|int|Sí|Población de un distrito|
 Esta tabla contiene información sobre territorios indígenas, su cantidad de habitantes, el nombre del pueblo, su representación legal y área.
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
- |ogc_fid |int |Sí |Identificador de objeto geoespacial
-|wkb_geometry|geometry|No|Serie de puntos geométricos que conforman la figura del cantón en el mapa.
+ogc_fid |int |Sí |Identificador de objeto geoespacial
+wkb_geometry|geometry|No|Serie de puntos geométricos que conforman la figura del cantón en el mapa.
 objectid|int|No|Identificador de objeto geoespacial
 cod_prov|varchar|No|Código de la  provincia
 cod_cant|varchar|No|Código del cantón
@@ -46,13 +46,12 @@ pob_pobre|float|No|Población en pobreza|
 Se almacenarán los datos referentes a cada día en específico con respecto a la cantidad de personas hospitalizadas en nuestro país. En la tabla se diferencian los hospitalizados en “salón” a los que se encuentran en Unidad de Cuidados Intensivos y además agrega el índice de positividad.
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
- | fecha|date | No|Día en el cual se reportan los datos.
+|fecha|date | No|Día en el cual se reportan los datos.
 casos_salon|int|Sí|Cantidad de personas hospitalizadas en salón.
 casos_uci|int|Sí|Cantidad de personas hospitalizadas en una Unidad de Cuidados Intensivos.
 indice_positividad|float|Sí|Porcentaje de personas que dan positivo en la prueba de COVID-19 entre todas las personas que se hicieron la prueba
 vacunas_primera_dosis|int|Sí|Cantidad de primeras dosis de vacunas contra el COVID-19 aplicada en la población.
 vacunas_segunda_dosis|int|Sí|Cantidad de seguundas dosis de vacunas contra el COVID-19 aplicada en la población.
-
 
 ## denuncia_911
 Esta tabla contiene datos sobre las denuncias de Covid 19 en cada distrito
@@ -67,7 +66,7 @@ cantidad|int|No|Cantidad de denuncias en el distrito|
 ## distrito
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
- |ogc_fid |int |No |Identificador de objeto geoespacial
+|ogc_fid |int |No |Identificador de objeto geoespacial
 wkb_geometry|geometry|Sí|Serie de puntos geométricos que conforman la figura del cantón en el mapa.
 objectid|int|Sí|Identificador de objeto geoespacial
 cod_prov|varchar|Sí|Código de la provincia
@@ -90,9 +89,9 @@ pesimista|float|No|Predicción del mayor número de contagios para la fecha|
 
 ## hogar
 Se almacenarán los datos referentes a un lugar en específico. Dentro de esta tabla se ubican diferentes datos como lo son la provincia, cantón, distrito y la dirección exacta donde se ubica el lugar. Además de esto, se almacenará la latitud y longitud para conocer la ubicación exacta. 
-Nombre        | Tipo de Dato | Permite nulos | Descripción
+Nombre| Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
- |provincia |varchar |Sí |Nombre de la provincia
+provincia|varchar |Sí |Nombre de la provincia
 canton|varchar|Sí|Nombre del cantón
 distrito|varchar|Sí|Nombre del distrito
 direccion|varchar|Sí|Dirección exacta de la vivienda. 
@@ -112,7 +111,7 @@ morbilidad|float|No|Cantidad de personas que se enferman en el distrito en relac
 Se almacenarán los datos referentes a las órdenes realizadas en una fecha en específico, además se enlazará los datos a un distrito.
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
- |fecha |date |No |Día en el cual se reportan los datos.
+fecha |date |No |Día en el cual se reportan los datos.
 cod_distrito|varchar|No|Distrito al que pertenece la orden
 denuncias_personas|int|Sí|Cantidad de personas denunciadas
 
@@ -135,7 +134,7 @@ y|float|No|Coordenada y|
 Se almacenarán los datos referentes a las predicciones que se realizarán para cada distrito de nuestro país según los cálculos realizados a partir de los datos suministrados anteriormente en esta base de datos.
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
- |codigo_distrito |int |No |Código del distrito
+|codigo_distrito |int |No |Código del distrito
 nombre_distrito|varchar|Sí|Nombre del distrito
 mes|int|No|Número del mes al que pertenecen los datos
 semana|varchar|No|Semana a la que pertenecen los datos
@@ -162,7 +161,7 @@ shape_area|float|No|Área de la figura|
 ## terr_indigena
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
- |area_ofi|numeric |No |Área del territorio indígena
+|area_ofi|numeric |No |Área del territorio indígena
 pueblo|varchar|No|El pueblo actual
 poblacion|numeric|No|Cantidad de habitantes
 repre_legal|varchar|No|Nombre oficial del territorio indígena
