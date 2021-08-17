@@ -212,12 +212,12 @@ wbk_geometry|geometry|No|Permite la localización de un lugar en el mapa
 ---
 
 ## proyeccion_distrito
-Esta tabla contiene información sobre los distritos,
+Esta tabla contiene información sobre los distritos
 Nombre        | Tipo de Dato | Permite nulos | Descripción
 :-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:
-|area_ofi|numeric |No |Área del territorio indígena
-pueblo|varchar|No|El pueblo actual
-poblacion|numeric|No|Cantidad de habitantes
-repre_legal|varchar|No|Nombre oficial del territorio indígena
-wbk_geometry|geometry|No|Permite la localización de un lugar en el mapa
+|codigo_dta|numeric |No |codigo del distrito
+porcentaje|numeric|Sí|Porcentaje de proyección
+fecha_inicio|date|No|Fecha inicio de proyección
+fecha_fin|date|Sí|Fecha fin de proyección
+muestra|numeric|No|Muestra de población
 ---
